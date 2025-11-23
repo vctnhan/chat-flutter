@@ -13,8 +13,4 @@ key.properties
 **/*.keystore
 **/*.jks
 
-storePassword=vnpay123
-keyPassword=vnpay123
-keyAlias=my-key-alias
-storeFile=app/my-release-key.jks
 
